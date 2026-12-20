@@ -18,6 +18,7 @@ Le site est hébergé gratuitement par GitHub Pages : chaque modification enregi
 | `fonts/` | Les polices Cormorant Garamond et Manrope, hébergées avec le site, et leurs licences |
 | `en/` | La version anglaise de la page d'accueil (`en/index.html`) et ses textes d'interface (`en/messages.js`) |
 | `balade-pointe-allegre/`, `plages-sainte-rose-deshaies/`, `que-faire-basse-terre/`, `ou-manger-sainte-rose-deshaies/` | Les quatre pages guides, chacune dans son dossier (`index.html`) |
+| `mc-tracker.js` | Le compteur de visites Metricool (sans cookies), chargé par chaque page |
 | `favicon.svg` | La libellule de l'onglet du navigateur |
 | `robots.txt` | Autorise Google, Bing et les assistants IA à lire le site |
 | `sitemap.xml` | Le plan du site, à déclarer à Google et à Bing |
